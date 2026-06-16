@@ -1,0 +1,8 @@
+{
+  "name": "test-project-venom",
+  "version": "1.0.0",
+  "dependencies": {
+    "@mycorp-internal/super-secret-auth-lib-venom": "^1.0.0",
+    "unclaimed-local-helper-venom": "file:../unclaimed-local-helper-venom"
+  }
+}
